@@ -469,7 +469,7 @@ def test_request_with_insufficient_weather_forecasts_returns_appropriate_error(a
     url = f"{api_url}/forecast/gd_lic"
 
     invalid_request = valid_request_gd_lic.copy()
-    invalid_request["start_time"] = "2025-06-24T10:00:00+00:00"  # I know there is not sufficient weather forecasts for this time (Swiss pilot)
+    invalid_request["start_time"] = "2025-06-01T10:00:00+00:00"  # I know there is not sufficient weather forecasts for this time (Swiss pilot)
 
     response = requests.post(url,
                              json=invalid_request,
